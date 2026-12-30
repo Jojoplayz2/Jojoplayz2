@@ -4,7 +4,7 @@ I am the owner of Arctic Claw Official. It is a game development organization th
 > As well, I do create Discord Servers and GitHub Respositories for users.
 > 
 > I am a graphic designer/builder. I work with the languages HTML and JavaScript.
-> You may reach me with my business email: **jojo@arcticclawofficial.com**
+> You may reach me with my business email: **jojo@tibbly.us**
 
 ## 📊 My Stats
 ![Profile Views](https://komarev.com/ghpvc/?username=Jojoplayz2&color=blue)<br><br>
